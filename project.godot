@@ -10,13 +10,27 @@ config_version=5
 
 [application]
 
-config/name="sacrifice-sanctuary"
+config/name="Sacrifice Sanctuary"
+config/description="A death game, murder mystery, kinetic novel in which 15 people, and a horse, are trapped in a bunker and made to kill each other."
+config/version="0.1.0"
+run/main_scene="uid://dqgm6ybdcqubx"
 config/features=PackedStringArray("4.7", "Forward Plus")
+boot_splash/image="uid://bo18t0b44nhg3"
+config/icon="uid://bo18t0b44nhg3"
+boot_splash/minimum_display_time=1000
+
+[audio]
+
+buses/default_bus_layout="uid://cy7xhnlpa72np"
 
 [display]
 
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
+
+[editor]
+
+version_control/plugin_name="godot_git_plugin"
 
 [physics]
 
